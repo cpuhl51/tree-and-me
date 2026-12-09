@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Stadt Wien – data.wien.gv.at (CC BY 4.0)",
  "gesamt": 233748,
  "zugaenglich": 201759,
@@ -99,8 +99,8 @@
   "Nyssa": 41,
   "Sequoiadendron": 39,
   "Laburnum": 38,
-  "Albizia": 38,
   "Cladrastis": 38,
+  "Albizia": 38,
   "Taxodium": 36,
   "Maclura": 34,
   "Tetradium": 33,
@@ -131,11 +131,11 @@
   "Thujopsis": 2,
   "Zanthoxylum": 2,
   "Clerodendrum": 2,
-  "Styrax": 1,
   "Nothofagus": 1,
   "Eucalyptus": 1,
   "Sassafras": 1,
-  "Baumgruppe": 1
+  "Baumgruppe": 1,
+  "Styrax": 1
  },
  "kategorien": {
   "laub": 180123,
