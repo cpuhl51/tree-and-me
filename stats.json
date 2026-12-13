@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Stadt Wien – data.wien.gv.at (CC BY 4.0)",
  "gesamt": 233785,
  "zugaenglich": 201746,
@@ -139,7 +139,7 @@
  },
  "kategorien": {
   "laub": 180113,
-  "nadel": 11327,
-  "obst": 10306
+  "obst": 10306,
+  "nadel": 11327
  }
 }
