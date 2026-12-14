@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "quelle": "Stadt Wien – data.wien.gv.at (CC BY 4.0)",
  "gesamt": 233785,
  "zugaenglich": 201746,
@@ -91,8 +91,8 @@
   "Castanea": 85,
   "Juniperus": 71,
   "Cercidiphyllum": 67,
-  "Larix": 63,
   "Ilex": 63,
+  "Larix": 63,
   "Mespilus": 48,
   "Broussonetia": 44,
   "Tamarix": 43,
@@ -106,8 +106,8 @@
   "Tetradium": 33,
   "Cotinus": 31,
   "Davidia": 30,
-  "Eucommina": 19,
   "Heptacodium": 19,
+  "Eucommina": 19,
   "Tsuga": 19,
   "Cydonia": 16,
   "Cupressus": 13,
@@ -139,7 +139,7 @@
  },
  "kategorien": {
   "laub": 180113,
-  "obst": 10306,
-  "nadel": 11327
+  "nadel": 11327,
+  "obst": 10306
  }
 }
